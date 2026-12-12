@@ -1,0 +1,7 @@
+name: astrbot_plugin_group_activity
+display_name: 群聊使用排行榜
+desc: 统计各群 CCB 和 GBP 指令使用次数，支持五个时间范围、图片榜单和群聊黑名单。
+version: v1.0.0
+author: block-fox
+repo: https://github.com/block-fox/astrbot_plugin_group_activity
+astrbot_version: ">=4.30.4"

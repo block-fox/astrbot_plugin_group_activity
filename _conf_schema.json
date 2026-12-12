@@ -1,0 +1,26 @@
+{
+  "excluded_groups": {
+    "description": "群聊黑名单",
+    "hint": "一项填写一个群号或 QQ 官方群 OpenID。加载新配置时会清除这些群已有的统计。",
+    "type": "list",
+    "default": []
+  },
+  "allow_public_queries": {
+    "description": "允许普通成员查询跨群榜单",
+    "hint": "榜单会显示群名、群号及头像。关闭时只有 AstrBot 管理员能查询。",
+    "type": "bool",
+    "default": false
+  },
+  "qq_group_numbers": {
+    "description": "QQ 官方群号映射",
+    "hint": "用于 QQ 官方机器人仅收到群 OpenID 的场景。每项格式为 群OpenID=QQ群号，可显示实际群号和头像。",
+    "type": "list",
+    "default": []
+  },
+  "font_path": {
+    "description": "中文字体路径",
+    "hint": "留空使用系统字体，例如 Noto Sans CJK。",
+    "type": "string",
+    "default": ""
+  }
+}
